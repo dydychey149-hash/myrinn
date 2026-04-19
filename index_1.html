@@ -1,0 +1,41 @@
+<script>
+function add() {
+  let a = document.getElementById("row").value*1;
+  let b = document.getElementById("col").value*1;
+  let t = document.getElementById("table");
+  let n = 0;
+  for (let i = 0; i < a; i++) {
+    let row = table.insertRow();
+
+    for (let j = 0; j < b; j++) {
+      let cell = row.insertCell();
+      n++;
+      cell.innerHTML =n+ " 🌷💖💖💖I LOVE YOU RINN💖💖💖🌷";
+    }
+  }
+}
+</script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Enter
+    <input type="text" placeholder="Enter Number" id="row"><br><br>
+    Enter
+    <input type="text" name="" id="col" placeholder="Enter Number">
+    <br>
+    <br>
+    <input type="button" value="ចុចហូវ​ babay😡" onclick="add()">
+    <br>
+    <br>
+    <table id="table">
+
+    </table>
+
+    
+</body>
+</html>
